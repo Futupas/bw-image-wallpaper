@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0; padding:0; background:#000; overflow:hidden;">
+    <canvas id="mainCanvas"></canvas>
+    <script src="app.js"></script>
+    <script>
+        // Override canvas CSS to force fullscreen
+        const canvas = document.getElementById('mainCanvas');
+        canvas.style.width = '100vw';
+        canvas.style.height = '100vh';
+        canvas.style.display = 'block';
+    </script>
+</body>
+</html>

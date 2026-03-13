@@ -5,9 +5,9 @@
 // ==========================================
 // const CANVAS_WIDTH = 1920;
 // const CANVAS_HEIGHT = 1080;
-const CANVAS_WIDTH = 3996;
-const CANVAS_HEIGHT = 2160;
-const DEFAULT_SIZE_PERCENT = 90; // % of WIDTH
+const CANVAS_WIDTH = 1170;
+const CANVAS_HEIGHT = 2532;
+const DEFAULT_SIZE_PERCENT = 10; // % of WIDTH
 const DEFAULT_IMAGE_PATH = 'IMG_3687.JPG'; // Updated image name
 
 // --- ENHANCED SMOOTHING CONSTANTS ---
